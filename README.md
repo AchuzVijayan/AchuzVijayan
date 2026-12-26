@@ -34,8 +34,7 @@ Senior Software Developer with experience in enterprise and e-commerce web appli
 - **Infosys Certified Infosys Equinox Professional**
 
 ### 📊 GitHub Stats
-![Aswathy's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AchuzVijayan&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AchuzVijayan&layout=compact&theme=tokyonight)
+![Aswathy's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=AchuzVijayan&theme=tokyo-night)
 ![GitHub Streak](https://streak-stats.demolab.com?user=AchuzVijayan&theme=tokyonight)
 
 ### 📫 Connect With Me
