@@ -1,10 +1,10 @@
-## Hi, I'm Aswathy! 👋
+# Hi, I'm Aswathy! 👋
 
-### Full Stack Developer | Java & Spring Boot | React & Next.js
+## Full Stack Developer | Java & Spring Boot | React & Next.js
 
 Senior Software Developer with experience in enterprise and e-commerce web application development, maintenance, and production support—now focused on building full-stack web applications, AI-assisted development, and automation tools.
 
-### 🚀 About Me
+## 🚀 About Me
 - 💼 Previously worked at **Infosys Limited** (Systems Engineer & Senior Software Developer), handling development, maintenance, and production support for enterprise and e-commerce accounts including Toyota, Adidas, Reebok, NuSkin, Young Living, Rue21, and Neiman Marcus Registry.
 - 💻 Building full-stack applications with **Java, Spring Boot, React, Next.js, and Node.js**.
 - 🌱 Exploring **GenAI, automation workflows, and modern web architecture**.
